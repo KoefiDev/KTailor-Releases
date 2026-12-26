@@ -1,18 +1,18 @@
 {
  "5.8": {
-  "build": "27.0.3-20261226-1",
+  "build": "27.0.3-20261226-2",
   "size": "10108706",
-  "sha256": "ea26e66773ee2c5127530d5c30ab0ea9594875446ebb08978a1a41fc7a2d9729",
+  "sha256": "03557d8285a3188632cb1b62ec93d5ad34007829f2a54de7c0d78a211a1679e5",
   "notes": "KTailor 27.0.3\n\nSimulation\n- Fabric no longer passes through itself, other garments or the body nearly as often, and it comes to rest instead of trembling on.\n- A garment goes on over another one more cleanly. Three layers at once can still get caught in each other: fit the inner one first and freeze it.\n- Uncrumple works more gently and keeps the right side out.\n\nDrawing\n- New: Polygon inside a shape, Shift+G. Right-click it to make a hole.\n- Round holes are round at every resolution, and small ones no longer vanish.\n\nExport\n- Exported garments no longer tear open at curved seams, for example at the armpit.\n\nGarments to play with\n- New folder Detailed: a T-shirt with a pocket, jeans and a hoodie with buttons. The hoodie in Basics is new too.\n- Unreal 5.8: the T-shirt, tucked shirt and hoodie in Basics now close at the seams. An update never replaces garments you already have. To get the new ones, take the folder Content/KTailor/Garments/Basics from the new zip.\n\nUpdates\n- New: KTailor looks once when Unreal starts whether there is a newer version. GitHub sees your IP address, as with every website. To switch it off, untick Settings > Check for Updates on Startup.\n- Check for Updates now says what is wrong when it cannot reach the updates.",
-  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.3-20261226-1/KTailor_27.0.3-20261226-1_UE5.8.zip",
-  "sig": "9ef78fb1f1f708c1094887f2c733a5dc7fd243be7ea21a4449ea3c5663a052bd76a96bd7223a87f71b1b13ee38286cf912fe2992c44e4f72d4c46deed8f35e03"
+  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.3-20261226-2/KTailor_27.0.3-20261226-2_UE5.8.zip",
+  "sig": "d4471b1e7bc7d60840dcab5d406918275fb4adc34149e9bb93893d32de83639b7d6ce7764fa86fa452d457ffa1ac81e3738cee7d9431a1ce7ada000f4821cb01"
  },
  "5.9": {
-  "build": "27.0.3-20261226-1",
+  "build": "27.0.3-20261226-2",
   "size": "10221858",
-  "sha256": "c217b5c36d7cc53d08974e33c5e278aac0d0094f4aa8f12d5d94b869beaec037",
+  "sha256": "9cd2fba97100cf994effd5463f617920ed4ee4dfc2be73ffaf514713a766fc7d",
   "notes": "KTailor 27.0.3\n\nSimulation\n- Fabric no longer passes through itself, other garments or the body nearly as often, and it comes to rest instead of trembling on.\n- A garment goes on over another one more cleanly. Three layers at once can still get caught in each other: fit the inner one first and freeze it.\n- Uncrumple works more gently and keeps the right side out.\n\nDrawing\n- New: Polygon inside a shape, Shift+G. Right-click it to make a hole.\n- Round holes are round at every resolution, and small ones no longer vanish.\n\nExport\n- Exported garments no longer tear open at curved seams, for example at the armpit.\n\nGarments to play with\n- New folder Detailed: a T-shirt with a pocket, jeans and a hoodie with buttons. The hoodie in Basics is new too.\n- Unreal 5.8: the T-shirt, tucked shirt and hoodie in Basics now close at the seams. An update never replaces garments you already have. To get the new ones, take the folder Content/KTailor/Garments/Basics from the new zip.\n\nUpdates\n- New: KTailor looks once when Unreal starts whether there is a newer version. GitHub sees your IP address, as with every website. To switch it off, untick Settings > Check for Updates on Startup.\n- Check for Updates now says what is wrong when it cannot reach the updates.",
-  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.3-20261226-1/KTailor_27.0.3-20261226-1_UE5.9.zip",
-  "sig": "e1c8c6145ea4845000ecb8481b5e2c56b86e582338e27416ec75738ca05344d9e147d2d668401bc5670b58f30694ba480e28176e985e71b4a381393de555060c"
+  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.3-20261226-2/KTailor_27.0.3-20261226-2_UE5.9.zip",
+  "sig": "07f067a28b4472d6b5079edfc577922fdade3735681aec1d4f152179ad8891f68f37f0c7209bdb9b1e2f57e92c4c1ee69e8ecc107794ef4b6f8562573fa0a20c"
  }
 }
