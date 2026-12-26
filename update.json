@@ -1,0 +1,18 @@
+{
+ "5.8": {
+  "build": "27.0.2-20261226-1",
+  "size": "7721386",
+  "sha256": "1eab273268bfc641ae427f2941e8128b7230beac41c6b96a9e69f25ba57e710e",
+  "notes": "First KTailor release with the Check for Updates button.",
+  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.2-20261226-1/KTailor_27.0.2-20261226-1_UE5.8.zip",
+  "sig": "47997bfb78bab790eb91260f74d77ada6d28b43034c13b9d5f2cfc9b8580500d7a0d2853165b4c7d2db99635020864268b9a7913e687abd62fdfaee53ca11a0c"
+ },
+ "5.9": {
+  "build": "27.0.2-20261226-1",
+  "size": "8748295",
+  "sha256": "a72541b6fd8e5521b3363e462ddd77b9ddfc57134dd572d9a97674623f82f8a9",
+  "notes": "First KTailor release with the Check for Updates button.",
+  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.2-20261226-1/KTailor_27.0.2-20261226-1_UE5.9.zip",
+  "sig": "fca0acbd5eb5c97aa6a7aa9ee2f607ad05365d798480591d9609fa961488c076c49b1262b761038ca72707b350869922a2728aa5865a23dd86e9a9fdddf1bc06"
+ }
+}
