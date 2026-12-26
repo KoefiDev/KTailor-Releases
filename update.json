@@ -1,18 +1,18 @@
 {
  "5.8": {
-  "build": "27.0.2-20261226-1",
-  "size": "7721386",
-  "sha256": "1eab273268bfc641ae427f2941e8128b7230beac41c6b96a9e69f25ba57e710e",
-  "notes": "First KTailor release with the Check for Updates button.",
-  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.2-20261226-1/KTailor_27.0.2-20261226-1_UE5.8.zip",
-  "sig": "47997bfb78bab790eb91260f74d77ada6d28b43034c13b9d5f2cfc9b8580500d7a0d2853165b4c7d2db99635020864268b9a7913e687abd62fdfaee53ca11a0c"
+  "build": "27.0.3-20261226-1",
+  "size": "10108706",
+  "sha256": "ea26e66773ee2c5127530d5c30ab0ea9594875446ebb08978a1a41fc7a2d9729",
+  "notes": "KTailor 27.0.3\n\nSimulation\n- Fabric no longer passes through itself, other garments or the body nearly as often, and it comes to rest instead of trembling on.\n- A garment goes on over another one more cleanly. Three layers at once can still get caught in each other: fit the inner one first and freeze it.\n- Uncrumple works more gently and keeps the right side out.\n\nDrawing\n- New: Polygon inside a shape, Shift+G. Right-click it to make a hole.\n- Round holes are round at every resolution, and small ones no longer vanish.\n\nExport\n- Exported garments no longer tear open at curved seams, for example at the armpit.\n\nGarments to play with\n- New folder Detailed: a T-shirt with a pocket, jeans and a hoodie with buttons. The hoodie in Basics is new too.\n- Unreal 5.8: the T-shirt, tucked shirt and hoodie in Basics now close at the seams. An update never replaces garments you already have. To get the new ones, take the folder Content/KTailor/Garments/Basics from the new zip.\n\nUpdates\n- New: KTailor looks once when Unreal starts whether there is a newer version. GitHub sees your IP address, as with every website. To switch it off, untick Settings > Check for Updates on Startup.\n- Check for Updates now says what is wrong when it cannot reach the updates.",
+  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.3-20261226-1/KTailor_27.0.3-20261226-1_UE5.8.zip",
+  "sig": "9ef78fb1f1f708c1094887f2c733a5dc7fd243be7ea21a4449ea3c5663a052bd76a96bd7223a87f71b1b13ee38286cf912fe2992c44e4f72d4c46deed8f35e03"
  },
  "5.9": {
-  "build": "27.0.2-20261226-1",
-  "size": "8748295",
-  "sha256": "a72541b6fd8e5521b3363e462ddd77b9ddfc57134dd572d9a97674623f82f8a9",
-  "notes": "First KTailor release with the Check for Updates button.",
-  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.2-20261226-1/KTailor_27.0.2-20261226-1_UE5.9.zip",
-  "sig": "fca0acbd5eb5c97aa6a7aa9ee2f607ad05365d798480591d9609fa961488c076c49b1262b761038ca72707b350869922a2728aa5865a23dd86e9a9fdddf1bc06"
+  "build": "27.0.3-20261226-1",
+  "size": "10221858",
+  "sha256": "c217b5c36d7cc53d08974e33c5e278aac0d0094f4aa8f12d5d94b869beaec037",
+  "notes": "KTailor 27.0.3\n\nSimulation\n- Fabric no longer passes through itself, other garments or the body nearly as often, and it comes to rest instead of trembling on.\n- A garment goes on over another one more cleanly. Three layers at once can still get caught in each other: fit the inner one first and freeze it.\n- Uncrumple works more gently and keeps the right side out.\n\nDrawing\n- New: Polygon inside a shape, Shift+G. Right-click it to make a hole.\n- Round holes are round at every resolution, and small ones no longer vanish.\n\nExport\n- Exported garments no longer tear open at curved seams, for example at the armpit.\n\nGarments to play with\n- New folder Detailed: a T-shirt with a pocket, jeans and a hoodie with buttons. The hoodie in Basics is new too.\n- Unreal 5.8: the T-shirt, tucked shirt and hoodie in Basics now close at the seams. An update never replaces garments you already have. To get the new ones, take the folder Content/KTailor/Garments/Basics from the new zip.\n\nUpdates\n- New: KTailor looks once when Unreal starts whether there is a newer version. GitHub sees your IP address, as with every website. To switch it off, untick Settings > Check for Updates on Startup.\n- Check for Updates now says what is wrong when it cannot reach the updates.",
+  "url": "https://github.com/KoefiDev/KTailor-Releases/releases/download/27.0.3-20261226-1/KTailor_27.0.3-20261226-1_UE5.9.zip",
+  "sig": "e1c8c6145ea4845000ecb8481b5e2c56b86e582338e27416ec75738ca05344d9e147d2d668401bc5670b58f30694ba480e28176e985e71b4a381393de555060c"
  }
 }
